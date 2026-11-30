@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Nov 2026 08:06:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:04:17 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Blood Test Detects Silent Cell Clones in Organs</title>
+      <description>Clones of mutant cells silently accumulate in your organs and may fuel the chronic diseases that wear us down—a hidden biology that medicine has been unable to study without invasive biopsies. A new blood test is attempting to make this process detectable, potentially reshaping how we understand disease.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-30.mp3" length="16832685" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-588</guid>
+      <pubDate>Mon, 30 Nov 2026 12:04:17 +0000</pubDate>
+      <itunes:duration>00:14:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Simple injection could replace surgery for inherited blindness</title>
       <description>Inherited blindness has a gene therapy that works—but it demands surgery, carries significant risk, and treats only part of the retina. What one team just demonstrated changes everything: the same therapy, delivered by a simple injection, potentially reaching the whole eye.</description>
