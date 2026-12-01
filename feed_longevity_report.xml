@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized intelligence brief on health, longevity, and life extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:14:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:09:31 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_report.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>AI-synthesized intelligence brief on health, longevity, and life extension research.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>New blood clock separates aging from immune cell shifts</title>
+      <description>Nearly every claim about reversing your aging clock might be built on a measurement error we couldn't see before. A new method exposes what standard blood tests have been confusing all along—and reveals what actually changed when you thought you got younger.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-01.mp3" length="20269965" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-589</guid>
+      <pubDate>Tue, 01 Dec 2026 08:09:31 +0000</pubDate>
+      <itunes:duration>00:16:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lymph Vessels Age by Losing Muscle Squeeze</title>
       <description>For years, we've blamed lymph vessel decline on cell death, but a new preprint upends that—the cells are still there, they've just stopped working. That changes what we can actually do about it.</description>
