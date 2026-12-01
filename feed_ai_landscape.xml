@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:04:18 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Anthropic Delays Next Model, Proposes AI Speed Limits</title>
+      <description>Anthropic delayed its next model and published legislation to slow the frontier—while the rest of the industry scrambled to respond within hours. This is the moment when the innovation race collides with the governance debate.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-01.mp3" length="17669805" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-590</guid>
+      <pubDate>Tue, 01 Dec 2026 09:04:18 +0000</pubDate>
+      <itunes:duration>00:14:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Congress questions Huang on Chinese spy and chip smuggling</title>
       <description>Jensen Huang testifies before Congress this week on suspected intelligence operations and smuggled chip sales—a moment that reveals Washington has reframed Nvidia from a corporate story into a national-security matter. The convergence of these questions suggests policymakers have connected something significant.</description>
