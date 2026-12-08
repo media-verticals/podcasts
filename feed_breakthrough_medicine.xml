@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:04:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:51:35 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>CAR-T Therapy Built Inside the Patient's Body</title>
+      <description>CAR-T therapy is transformative but burdened by weeks of harvesting, factory engineering, and bespoke manufacturing — an expensive ordeal for each patient. What if you could bypass the factory entirely and engineer the therapy directly inside the patient's body instead?</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-08.mp3" length="16362285" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-591</guid>
+      <pubDate>Tue, 08 Dec 2026 15:51:35 +0000</pubDate>
+      <itunes:duration>00:13:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Blood Test Detects Silent Cell Clones in Organs</title>
       <description>Clones of mutant cells silently accumulate in your organs and may fuel the chronic diseases that wear us down—a hidden biology that medicine has been unable to study without invasive biopsies. A new blood test is attempting to make this process detectable, potentially reshaping how we understand disease.</description>
