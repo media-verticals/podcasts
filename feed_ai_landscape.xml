@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:11:56 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Elliptic Curve Cryptography Flaw Forces AI Restrictions</title>
+      <description>One of the cryptographic systems protecting your everyday internet traffic has been cracked by AI—and a major AI lab is now banning itself from helping others do the same. We unpick what shifted, why it matters, and the researcher rebellion now brewing over who gets to use powerful models for sensitive science.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-09.mp3" length="18867885" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-593</guid>
+      <pubDate>Wed, 09 Dec 2026 08:11:56 +0000</pubDate>
+      <itunes:duration>00:15:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nvidia's Secret Mellanox Pact and the Chip Export Loophole</title>
       <description>Seven years after Nvidia's secret deal with Chinese regulators, Congress is discovering it may have been the loophole that undid America's entire chip export strategy. What tech companies promised China in 2019 is now reshaping the battle over AI dominance.</description>
