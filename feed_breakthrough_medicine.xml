@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:51:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:25:33 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>New ADAR enzyme improves base editing accuracy 160-fold</title>
+      <description>Base editing has been held back by one limitation: unwanted changes to neighboring DNA letters. This week, researchers switched to an entirely different enzyme family, with accuracy gains that could reshape which base edits become therapeutically viable.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-10.mp3" length="17417805" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-594</guid>
+      <pubDate>Thu, 10 Dec 2026 08:25:33 +0000</pubDate>
+      <itunes:duration>00:14:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CAR-T Therapy Built Inside the Patient's Body</title>
       <description>CAR-T therapy is transformative but burdened by weeks of harvesting, factory engineering, and bespoke manufacturing — an expensive ordeal for each patient. What if you could bypass the factory entirely and engineer the therapy directly inside the patient's body instead?</description>
