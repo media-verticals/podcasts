@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:49:03 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Eight-Gigawatt Data Center Pauses as Nvidia Redefines Hardware Ownership</title>
+      <description>An eight-gigawatt compute project just paused while seeking financing, and Nvidia announced it will own rather than sell its AI hardware to regional providers—signaling a fundamental shift in who's supposed to shoulder the cost of the buildout. This is where the market's assumptions about AI infrastructure collide with financial reality.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-11.mp3" length="20505645" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-597</guid>
+      <pubDate>Fri, 11 Dec 2026 07:49:03 +0000</pubDate>
+      <itunes:duration>00:17:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nvidia's Eleven Risk Factors and Token Price Collapse</title>
       <description>In a single quarter, Nvidia escalated from three flagged risks to eleven and changed its tone from hypothetical to real—a shift that suggests the AI buildout's financial foundation is cracking. What broke, and what it means for the companies betting billions on this bet, starts here.</description>
