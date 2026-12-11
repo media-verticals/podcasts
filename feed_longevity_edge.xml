@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized intelligence brief on health, longevity, and life extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:28:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:38:10 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_edge.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>AI-synthesized intelligence brief on health, longevity, and life extension research.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>How the Immortal Jellyfish Reverses Its Aging</title>
+      <description>For the first time, researchers have decoded how immortal jellyfish reverse aging at the cellular level. This discovery opens a path to something longevity science thought impossible.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-11.mp3" length="8073645" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-598</guid>
+      <pubDate>Fri, 11 Dec 2026 12:38:10 +0000</pubDate>
+      <itunes:duration>00:06:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>In Alzheimer's brains, immunity soars while mitochondria fail</title>
       <description>A new imaging technique has revealed something hidden in early Alzheimer's brains: two systems locked in opposition within the same brain regions. Understanding this relationship—captured now for the first time—could unlock where and how to interrupt the disease's progression.</description>
