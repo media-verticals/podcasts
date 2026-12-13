@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:56:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:55:08 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>OpenAI Claims Proofs of Major Math Conjectures</title>
+      <description>OpenAI posted proofs of some of mathematics' oldest unsolved problems this week — arriving the same week its revenue reportedly fell short. We dig into the verification, decode why the timing matters, and separate the credible from the hype.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-13.mp3" length="14920845" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-600</guid>
+      <pubDate>Sun, 13 Dec 2026 07:55:08 +0000</pubDate>
+      <itunes:duration>00:12:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>OpenAI Launches Astra, Pricing It Below Claude Fable</title>
       <description>OpenAI's Astra model disrupts the economic calculus that's driven model selection for the past year, forcing builders to reconsider which option actually makes sense for production. We break down what shifted and why this price-to-capability ratio matters for anyone building at scale.</description>
