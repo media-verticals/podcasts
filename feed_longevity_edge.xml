@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized intelligence brief on health, longevity, and life extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:50:35 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_edge.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>AI-synthesized intelligence brief on health, longevity, and life extension research.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Longevity Gene Caused Inflammation and Early Female Death</title>
+      <description>What if the genes we're banking on to extend human lifespan are actually making things worse? A surprising result challenges the foundations of longevity research—and reveals why we've been systematically blind to crucial sex-specific dangers lurking in our most promising candidates.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-18.mp3" length="20631405" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-601</guid>
+      <pubDate>Fri, 18 Dec 2026 12:50:35 +0000</pubDate>
+      <itunes:duration>00:17:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>How the Immortal Jellyfish Reverses Its Aging</title>
       <description>For the first time, researchers have decoded how immortal jellyfish reverse aging at the cellular level. This discovery opens a path to something longevity science thought impossible.</description>
