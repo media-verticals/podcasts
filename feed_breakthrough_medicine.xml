@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:25:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:56:33 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>CRISPR Gene Editing Leaves More Traces Than Expected</title>
+      <description>Gene therapy promised precision medicine at scale, but new research challenges fundamental assumptions about how the editing techniques actually work—raising urgent questions about safety, real costs, and access to treatments that may require rethinking from the ground up.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-19.mp3" length="19529325" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-603</guid>
+      <pubDate>Sat, 19 Dec 2026 07:56:33 +0000</pubDate>
+      <itunes:duration>00:16:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>New ADAR enzyme improves base editing accuracy 160-fold</title>
       <description>Base editing has been held back by one limitation: unwanted changes to neighboring DNA letters. This week, researchers switched to an entirely different enzyme family, with accuracy gains that could reshape which base edits become therapeutically viable.</description>
