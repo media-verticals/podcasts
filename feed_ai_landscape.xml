@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:16:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:25:17 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI-synthesized daily intelligence brief covering AI, tech infrastructure, and the forces shaping the industry.</itunes:summary>
@@ -30,6 +30,15 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Three AI Labs Launch Voice and Camera AI Simultaneously</title>
+      <description>Within two days, three major AI labs—OpenAI, Anthropic, Meta—all launched toward the same frontier: voice and camera interfaces that work in real-time. The sudden convergence signals what the industry believes matters most right now, and the implications are already moving through policy, security, and what these systems can do in your life.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-19.mp3" length="19455405" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-604</guid>
+      <pubDate>Sat, 19 Dec 2026 08:25:17 +0000</pubDate>
+      <itunes:duration>00:16:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Banks Refuse to Cover AI Agent Account Losses</title>
       <description>Banks are rewriting their policies to refuse coverage for AI agent losses—shifting the risk entirely to you. It's one piece of a larger pattern: as artificial systems gain access to our money, our health, and our private thoughts, the institutions writing the rules are stepping back from responsibility.</description>
