@@ -6,12 +6,12 @@
   <channel>
     <title>Breakthrough Medicine</title>
     <link>https://media-verticals.github.io/podcasts/</link>
-    <description>Intelligence brief on the future of medicine, biotech, and health innovation.</description>
+    <description>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</description>
     <language>en-us</language>
     <lastBuildDate>Sat, 19 Dec 2026 07:56:33 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
-    <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation.</itunes:summary>
+    <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:author>Knowledge Studio</podcast:author>
@@ -32,7 +32,9 @@
     <itunes:category text="Health &amp; Fitness"/>
     <item>
       <title>CRISPR Gene Editing Leaves More Traces Than Expected</title>
-      <description>Gene therapy promised precision medicine at scale, but new research challenges fundamental assumptions about how the editing techniques actually work—raising urgent questions about safety, real costs, and access to treatments that may require rethinking from the ground up.</description>
+      <description>Gene therapy promised precision medicine at scale, but new research challenges fundamental assumptions about how the editing techniques actually work—raising urgent questions about safety, real costs, and access to treatments that may require rethinking from the ground up.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-19.mp3" length="19529325" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-603</guid>
       <pubDate>Sat, 19 Dec 2026 07:56:33 +0000</pubDate>
@@ -41,7 +43,9 @@
     </item>
     <item>
       <title>New ADAR enzyme improves base editing accuracy 160-fold</title>
-      <description>Base editing has been held back by one limitation: unwanted changes to neighboring DNA letters. This week, researchers switched to an entirely different enzyme family, with accuracy gains that could reshape which base edits become therapeutically viable.</description>
+      <description>Base editing has been held back by one limitation: unwanted changes to neighboring DNA letters. This week, researchers switched to an entirely different enzyme family, with accuracy gains that could reshape which base edits become therapeutically viable.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-10.mp3" length="17417805" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-594</guid>
       <pubDate>Thu, 10 Dec 2026 08:25:33 +0000</pubDate>
@@ -50,7 +54,9 @@
     </item>
     <item>
       <title>CAR-T Therapy Built Inside the Patient's Body</title>
-      <description>CAR-T therapy is transformative but burdened by weeks of harvesting, factory engineering, and bespoke manufacturing — an expensive ordeal for each patient. What if you could bypass the factory entirely and engineer the therapy directly inside the patient's body instead?</description>
+      <description>CAR-T therapy is transformative but burdened by weeks of harvesting, factory engineering, and bespoke manufacturing — an expensive ordeal for each patient. What if you could bypass the factory entirely and engineer the therapy directly inside the patient's body instead?
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-08.mp3" length="16362285" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-591</guid>
       <pubDate>Tue, 08 Dec 2026 15:51:35 +0000</pubDate>
@@ -59,7 +65,9 @@
     </item>
     <item>
       <title>Blood Test Detects Silent Cell Clones in Organs</title>
-      <description>Clones of mutant cells silently accumulate in your organs and may fuel the chronic diseases that wear us down—a hidden biology that medicine has been unable to study without invasive biopsies. A new blood test is attempting to make this process detectable, potentially reshaping how we understand disease.</description>
+      <description>Clones of mutant cells silently accumulate in your organs and may fuel the chronic diseases that wear us down—a hidden biology that medicine has been unable to study without invasive biopsies. A new blood test is attempting to make this process detectable, potentially reshaping how we understand disease.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-30.mp3" length="16832685" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-588</guid>
       <pubDate>Mon, 30 Nov 2026 12:04:17 +0000</pubDate>
@@ -68,7 +76,9 @@
     </item>
     <item>
       <title>Simple injection could replace surgery for inherited blindness</title>
-      <description>Inherited blindness has a gene therapy that works—but it demands surgery, carries significant risk, and treats only part of the retina. What one team just demonstrated changes everything: the same therapy, delivered by a simple injection, potentially reaching the whole eye.</description>
+      <description>Inherited blindness has a gene therapy that works—but it demands surgery, carries significant risk, and treats only part of the retina. What one team just demonstrated changes everything: the same therapy, delivered by a simple injection, potentially reaching the whole eye.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-26.mp3" length="17749485" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-581</guid>
       <pubDate>Thu, 26 Nov 2026 08:06:28 +0000</pubDate>
@@ -77,7 +87,9 @@
     </item>
     <item>
       <title>CAR-T Finally Works Against T-Cell Cancers</title>
-      <description>CAR-T therapy has been a one-trick pony — brilliant against B-cell cancers but mysteriously powerless against T-cell cancers — until this week. A new paper cracks open why, and delivers the first clean proof that engineered T cells can finally work against their own kind, solving a problem that has shadowed cell therapy for years.</description>
+      <description>CAR-T therapy has been a one-trick pony — brilliant against B-cell cancers but mysteriously powerless against T-cell cancers — until this week. A new paper cracks open why, and delivers the first clean proof that engineered T cells can finally work against their own kind, solving a problem that has shadowed cell therapy for years.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-23.mp3" length="18430125" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-578</guid>
       <pubDate>Mon, 23 Nov 2026 12:34:53 +0000</pubDate>
@@ -86,7 +98,9 @@
     </item>
     <item>
       <title>Prion Prevention Achieved for First Time</title>
-      <description>An FDA approval breaks a decades-long treatment drought for a rapidly fatal pediatric disease. The larger story is a mouse study suggesting prion disease prevention is now possible — a finding that fundamentally reshapes what we think is achievable for an entire category of brain illness.</description>
+      <description>An FDA approval breaks a decades-long treatment drought for a rapidly fatal pediatric disease. The larger story is a mouse study suggesting prion disease prevention is now possible — a finding that fundamentally reshapes what we think is achievable for an entire category of brain illness.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-19.mp3" length="17916045" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-571</guid>
       <pubDate>Thu, 19 Nov 2026 12:19:27 +0000</pubDate>
@@ -95,7 +109,9 @@
     </item>
     <item>
       <title>First in-body CRISPR therapy for hereditary angioedema nears FDA approval</title>
-      <description>The boundary between what CRISPR can treat is about to move. An FDA approval expected in March 2027 would allow gene editing to happen directly inside the body for the first time—opening doors to diseases we've never reached, and rewriting what's possible in gene medicine.</description>
+      <description>The boundary between what CRISPR can treat is about to move. An FDA approval expected in March 2027 would allow gene editing to happen directly inside the body for the first time—opening doors to diseases we've never reached, and rewriting what's possible in gene medicine.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-16.mp3" length="19322925" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-566</guid>
       <pubDate>Mon, 16 Nov 2026 08:08:50 +0000</pubDate>
@@ -104,7 +120,9 @@
     </item>
     <item>
       <title>EBV-Infected B Cells Explain CAR-T's Lupus Cure</title>
-      <description>A testable mechanism this week for why an engineered cancer therapy is producing durable remissions in autoimmune disease. If it holds, it reframes what CAR-T might actually be doing — and what one of medicine's most expensive tools could become.</description>
+      <description>A testable mechanism this week for why an engineered cancer therapy is producing durable remissions in autoimmune disease. If it holds, it reframes what CAR-T might actually be doing — and what one of medicine's most expensive tools could become.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-09.mp3" length="19959885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-556</guid>
       <pubDate>Mon, 09 Nov 2026 08:08:23 +0000</pubDate>
@@ -113,7 +131,9 @@
     </item>
     <item>
       <title>The FTO Problem in Acute Myeloid Leukemia</title>
-      <description>A preprint using direct RNA sequencing challenges a foundational assumption in leukemia biology that has driven years of therapeutic development, raising urgent questions about the field's understanding of how cancer actually works. Hear why this moment of scientific self-correction matters, even before the work is peer reviewed.</description>
+      <description>A preprint using direct RNA sequencing challenges a foundational assumption in leukemia biology that has driven years of therapeutic development, raising urgent questions about the field's understanding of how cancer actually works. Hear why this moment of scientific self-correction matters, even before the work is peer reviewed.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-11-02.mp3" length="20356365" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-546</guid>
       <pubDate>Mon, 02 Nov 2026 08:06:34 +0000</pubDate>
@@ -122,7 +142,9 @@
     </item>
     <item>
       <title>First Gene Therapy Approved for Sanfilippo A</title>
-      <description>Sanfilippo A — a neurodegenerative disease that steals childhood progressively — just got its first disease-modifying therapy. But the real breakthrough is structural: a single systemic gene therapy dose that crosses the blood-brain barrier, a frontier this entire field has been unable to cross until now.</description>
+      <description>Sanfilippo A — a neurodegenerative disease that steals childhood progressively — just got its first disease-modifying therapy. But the real breakthrough is structural: a single systemic gene therapy dose that crosses the blood-brain barrier, a frontier this entire field has been unable to cross until now.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-29.mp3" length="21985005" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-540</guid>
       <pubDate>Thu, 29 Oct 2026 22:09:53 +0000</pubDate>
@@ -131,7 +153,9 @@
     </item>
     <item>
       <title>GENGLYCOS Reduces Cornstarch Burden in Glycogen Storage Disease</title>
-      <description>The formal documentation for a major gene therapy approval lands this week. The unusual indication language reveals a fundamental shift in how regulators define success in genetic medicine—and it will reshape how future approvals are constructed.</description>
+      <description>The formal documentation for a major gene therapy approval lands this week. The unusual indication language reveals a fundamental shift in how regulators define success in genetic medicine—and it will reshape how future approvals are constructed.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-26.mp3" length="32749485" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-535</guid>
       <pubDate>Tue, 27 Oct 2026 04:32:00 +0000</pubDate>
@@ -140,7 +164,9 @@
     </item>
     <item>
       <title>CRISPR cuts cholesterol in half with a single dose</title>
-      <description>For the first time, CRISPR is being tested on cholesterol, the single most common chronic risk factor in medicine, potentially affecting hundreds of millions of people. An early Phase 1 signal is unverified, but the shift it represents in genetic medicine's scope is already significant.</description>
+      <description>For the first time, CRISPR is being tested on cholesterol, the single most common chronic risk factor in medicine, potentially affecting hundreds of millions of people. An early Phase 1 signal is unverified, but the shift it represents in genetic medicine's scope is already significant.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-22.mp3" length="26831565" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-527</guid>
       <pubDate>Thu, 22 Oct 2026 07:21:11 +0000</pubDate>
@@ -149,7 +175,9 @@
     </item>
     <item>
       <title>How Gene Editing Scales: First Evidence from 148 Trials</title>
-      <description>Gene editing's scalability has been debated almost entirely in theory—until now. A comprehensive census of 148 registered trials provides the first empirical evidence for whether this field becomes a true drug industry or remains a collection of bespoke treatments.</description>
+      <description>Gene editing's scalability has been debated almost entirely in theory—until now. A comprehensive census of 148 registered trials provides the first empirical evidence for whether this field becomes a true drug industry or remains a collection of bespoke treatments.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-19.mp3" length="33502605" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-523</guid>
       <pubDate>Mon, 19 Oct 2026 12:21:52 +0000</pubDate>
@@ -158,7 +186,9 @@
     </item>
     <item>
       <title>How TDP-43 Splicing Reframes Alzheimer's Disease</title>
-      <description>The molecular mechanism behind Alzheimer's disease may be something research has overlooked. This discovery reframes where the disease originates and what needs to be therapeutically targeted.</description>
+      <description>The molecular mechanism behind Alzheimer's disease may be something research has overlooked. This discovery reframes where the disease originates and what needs to be therapeutically targeted.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-15.mp3" length="36965325" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-516</guid>
       <pubDate>Thu, 15 Oct 2026 07:25:12 +0000</pubDate>
@@ -167,7 +197,9 @@
     </item>
     <item>
       <title>De Novo Enzymes Perform New-to-Nature Chemistry</title>
-      <description>The hunt for the right enzyme—the bottleneck that's shaped biomanufacturing for decades—might finally be removable. But this week's signal isn't about that breakthrough; it's about the harder question five papers are converging on: how do you verify you're in control of something you've designed from scratch?</description>
+      <description>The hunt for the right enzyme—the bottleneck that's shaped biomanufacturing for decades—might finally be removable. But this week's signal isn't about that breakthrough; it's about the harder question five papers are converging on: how do you verify you're in control of something you've designed from scratch?
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-12.mp3" length="29629005" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-511</guid>
       <pubDate>Mon, 12 Oct 2026 07:25:06 +0000</pubDate>
@@ -176,7 +208,9 @@
     </item>
     <item>
       <title>T Cells Engineered to Deliver Gene Editors</title>
-      <description>What if the immune system's own cells could be turned into couriers for gene-editing machinery? Researchers have engineered T cells to do exactly that—a shift that opens therapeutic possibilities that chemistry-based delivery systems fundamentally cannot reach.</description>
+      <description>What if the immune system's own cells could be turned into couriers for gene-editing machinery? Researchers have engineered T cells to do exactly that—a shift that opens therapeutic possibilities that chemistry-based delivery systems fundamentally cannot reach.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-09.mp3" length="28324845" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-508</guid>
       <pubDate>Fri, 09 Oct 2026 23:13:28 +0000</pubDate>
@@ -185,7 +219,9 @@
     </item>
     <item>
       <title>Pancreatic tumor stress predicts CAR-T cell therapy response</title>
-      <description>The CAR-T field has stopped trying to build a better cell and started trying to understand the situation the cell is walking into — a strategic shift that four separate signals in this brief reveal is reshaping immunotherapy at its foundation. This reorientation transforms how we design treatment and what's possible for patients on these therapies.</description>
+      <description>The CAR-T field has stopped trying to build a better cell and started trying to understand the situation the cell is walking into — a strategic shift that four separate signals in this brief reveal is reshaping immunotherapy at its foundation. This reorientation transforms how we design treatment and what's possible for patients on these therapies.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-05.mp3" length="25522125" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-500</guid>
       <pubDate>Mon, 05 Oct 2026 07:17:15 +0000</pubDate>
@@ -194,7 +230,9 @@
     </item>
     <item>
       <title>Base Editing Rescues Progeria Without Targeting the Mutation</title>
-      <description>Progeria was rescued by fixing not the mutation that causes it, but the damage it produces—a distinction that rewrites the entire strategy for rare disease. This episode explores why that single shift matters more than the gene edit itself.</description>
+      <description>Progeria was rescued by fixing not the mutation that causes it, but the damage it produces—a distinction that rewrites the entire strategy for rare disease. This episode explores why that single shift matters more than the gene edit itself.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-10-01.mp3" length="23610285" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-495</guid>
       <pubDate>Thu, 01 Oct 2026 14:52:07 +0000</pubDate>
@@ -203,7 +241,9 @@
     </item>
     <item>
       <title>Zanvastro: First Approved Drug for Alexander Disease</title>
-      <description>After thirty years of research, the FDA approved Zanvastro—the first-ever drug for Alexander disease, a rare and previously untreatable neurological condition. This disease-modifying therapy fundamentally shifts what was possible for families facing this diagnosis.</description>
+      <description>After thirty years of research, the FDA approved Zanvastro—the first-ever drug for Alexander disease, a rare and previously untreatable neurological condition. This disease-modifying therapy fundamentally shifts what was possible for families facing this diagnosis.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-28.mp3" length="26576685" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-489</guid>
       <pubDate>Mon, 28 Sep 2026 12:50:58 +0000</pubDate>
@@ -212,7 +252,9 @@
     </item>
     <item>
       <title>Why CAR-T Succeeds in Blood but Not Brain</title>
-      <description>CAR-T therapy transformed blood cancer treatment, but in the brain it barely works at all. Understanding why this difference exists isn't just a technical problem—it exposes something fundamental about how we choose which therapies might actually help.</description>
+      <description>CAR-T therapy transformed blood cancer treatment, but in the brain it barely works at all. Understanding why this difference exists isn't just a technical problem—it exposes something fundamental about how we choose which therapies might actually help.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-26.mp3" length="23188845" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-486</guid>
       <pubDate>Sat, 26 Sep 2026 07:16:54 +0000</pubDate>
@@ -221,7 +263,9 @@
     </item>
     <item>
       <title>Moderna's mFlusiva: First mRNA Flu Vaccine Reaches Pharmacies</title>
-      <description>Moderna's mFlusiva reaching pharmacies marks a watershed moment: mRNA's first application as routine infrastructure. When a technology moves from crisis response and cutting-edge trials to annual, ordinary reliability, something fundamental changes—and that's exactly what's happening here.</description>
+      <description>Moderna's mFlusiva reaching pharmacies marks a watershed moment: mRNA's first application as routine infrastructure. When a technology moves from crisis response and cutting-edge trials to annual, ordinary reliability, something fundamental changes—and that's exactly what's happening here.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-23.mp3" length="23354445" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-482</guid>
       <pubDate>Thu, 24 Sep 2026 04:09:30 +0000</pubDate>
@@ -230,7 +274,9 @@
     </item>
     <item>
       <title>AI Drug Actually Slows Biological Aging in Humans</title>
-      <description>An AI-designed drug just produced the kind of aging reversal data that was supposed to stay theoretical—and it's forcing a complete rethink of what's actually possible in the longevity frontier. What shifted from last week to this one reframes not just this molecule, but what it means when an AI discovery makes it to human patients.</description>
+      <description>An AI-designed drug just produced the kind of aging reversal data that was supposed to stay theoretical—and it's forcing a complete rethink of what's actually possible in the longevity frontier. What shifted from last week to this one reframes not just this molecule, but what it means when an AI discovery makes it to human patients.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-17.mp3" length="20544525" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-471</guid>
       <pubDate>Thu, 17 Sep 2026 07:13:14 +0000</pubDate>
@@ -239,7 +285,9 @@
     </item>
     <item>
       <title>Stopping Senescent Cell Formation Before It Starts</title>
-      <description>Everything we've been doing to fight cellular aging might be one step too late—and this week's research suggests the real leverage is upstream, at prevention. The implications for what becomes possible without the complications of cleanup are significant.</description>
+      <description>Everything we've been doing to fight cellular aging might be one step too late—and this week's research suggests the real leverage is upstream, at prevention. The implications for what becomes possible without the complications of cleanup are significant.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-14.mp3" length="19040205" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-468</guid>
       <pubDate>Mon, 14 Sep 2026 07:10:42 +0000</pubDate>
@@ -248,7 +296,9 @@
     </item>
     <item>
       <title>The Longevity Credibility Unlock: From Lab to Life</title>
-      <description>The longevity frontier just crossed its credibility threshold—for the first time, multiple independent biological clocks developed by different labs are converging on the same aging reversal signal. This shift from theoretical mechanisms to measurable reality changes everything downstream.</description>
+      <description>The longevity frontier just crossed its credibility threshold—for the first time, multiple independent biological clocks developed by different labs are converging on the same aging reversal signal. This shift from theoretical mechanisms to measurable reality changes everything downstream.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-10.mp3" length="22575885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-462</guid>
       <pubDate>Thu, 10 Sep 2026 07:20:35 +0000</pubDate>
@@ -257,7 +307,9 @@
     </item>
     <item>
       <title>Aging Isn't Inevitable: Two Breakthroughs Prove It</title>
-      <description>Two independent breakthroughs converged this week—one in human tissue, one in animal models—both proving that aging's biological pathways are no longer theoretical, they're targetable. This is the first moment where mainstream drugs show real activity against aging mechanisms in living systems, shifting the frontier from "what if" to "what now."</description>
+      <description>Two independent breakthroughs converged this week—one in human tissue, one in animal models—both proving that aging's biological pathways are no longer theoretical, they're targetable. This is the first moment where mainstream drugs show real activity against aging mechanisms in living systems, shifting the frontier from "what if" to "what now."
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-07.mp3" length="16280685" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-457</guid>
       <pubDate>Mon, 07 Sep 2026 07:23:56 +0000</pubDate>
@@ -266,7 +318,9 @@
     </item>
     <item>
       <title>Personalized Cancer Vaccines Cross Into Scale</title>
-      <description>The bottleneck on personalized cancer vaccines was never the biology—it was always manufacturing timelines. That constraint just broke, and what happens next will reshape personalized medicine at scale.</description>
+      <description>The bottleneck on personalized cancer vaccines was never the biology—it was always manufacturing timelines. That constraint just broke, and what happens next will reshape personalized medicine at scale.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-03.mp3" length="16846125" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-452</guid>
       <pubDate>Thu, 03 Sep 2026 07:06:09 +0000</pubDate>
@@ -275,7 +329,9 @@
     </item>
     <item>
       <title>When Cancer Therapy Reveals Aging's Blueprint</title>
-      <description>A fundamental barrier in cancer therapy has suddenly become permeable, revealing mechanisms of cellular aging that were hidden until now. The window to act on this convergence is measured in months, not years.</description>
+      <description>A fundamental barrier in cancer therapy has suddenly become permeable, revealing mechanisms of cellular aging that were hidden until now. The window to act on this convergence is measured in months, not years.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-09-02.mp3" length="15674925" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-450</guid>
       <pubDate>Wed, 02 Sep 2026 04:55:13 +0000</pubDate>
@@ -284,7 +340,9 @@
     </item>
     <item>
       <title>KRAS Was Undruggable. The FDA Just Changed That.</title>
-      <description>The FDA just shifted how it approves precision cancer drugs, prioritizing speed over waiting for long-term data—moving impossible treatments to patients faster than ever before. But that approval speed is surfacing an affordability crisis that regulation isn't solving, and the consequences are about to reshape global healthcare access.</description>
+      <description>The FDA just shifted how it approves precision cancer drugs, prioritizing speed over waiting for long-term data—moving impossible treatments to patients faster than ever before. But that approval speed is surfacing an affordability crisis that regulation isn't solving, and the consequences are about to reshape global healthcare access.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-08-27.mp3" length="14271885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-446</guid>
       <pubDate>Thu, 27 Aug 2026 07:03:08 +0000</pubDate>
@@ -293,7 +351,9 @@
     </item>
     <item>
       <title>How Personalized mRNA Vaccines Finally Conquered Melanoma</title>
-      <description>Personalized cancer vaccines were always theoretically powerful but practically impossible—manufacturing a custom vaccine for each patient took too long. A major trial just proved that constraint has been broken, clearing a path to patient access within months.</description>
+      <description>Personalized cancer vaccines were always theoretically powerful but practically impossible—manufacturing a custom vaccine for each patient took too long. A major trial just proved that constraint has been broken, clearing a path to patient access within months.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-08-24.mp3" length="14330445" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-441</guid>
       <pubDate>Mon, 24 Aug 2026 07:00:10 +0000</pubDate>
@@ -302,7 +362,9 @@
     </item>
     <item>
       <title>Personalized Cancer Vaccines Prove Effective for Melanoma</title>
-      <description>The one problem that made personalized cancer medicine impossible—time—just got solved. Here's why that breakthrough matters more than the mRNA itself, and why it's the moment everything changes.</description>
+      <description>The one problem that made personalized cancer medicine impossible—time—just got solved. Here's why that breakthrough matters more than the mRNA itself, and why it's the moment everything changes.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-08-20.mp3" length="16719405" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-434</guid>
       <pubDate>Thu, 20 Aug 2026 07:01:01 +0000</pubDate>
@@ -311,7 +373,9 @@
     </item>
     <item>
       <title>Tau Inverted: Reshaping a Decade of Alzheimer's Research</title>
-      <description>A decade of Alzheimer's research—billions in funding and failed drug trials—was built on a misunderstanding of how tau actually damages the brain. A new discovery has inverted that model entirely, and it changes which therapeutic strategies could actually work.</description>
+      <description>A decade of Alzheimer's research—billions in funding and failed drug trials—was built on a misunderstanding of how tau actually damages the brain. A new discovery has inverted that model entirely, and it changes which therapeutic strategies could actually work.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-08-10.mp3" length="18256365" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-429</guid>
       <pubDate>Mon, 10 Aug 2026 07:13:01 +0000</pubDate>
@@ -320,7 +384,9 @@
     </item>
     <item>
       <title>The Brain's Immune Transformation Starts at Fifty</title>
-      <description>At fifty, your brain's immune system undergoes a radical structural reorganization—and this biological checkpoint may hold the key to preventing cognitive decline before it becomes irreversible. New research reveals this midlife switch is coupled with silent pathology accumulating for decades, suggesting a narrow intervention window exists for those willing to act before the cascade becomes unavoidable.</description>
+      <description>At fifty, your brain's immune system undergoes a radical structural reorganization—and this biological checkpoint may hold the key to preventing cognitive decline before it becomes irreversible. New research reveals this midlife switch is coupled with silent pathology accumulating for decades, suggesting a narrow intervention window exists for those willing to act before the cascade becomes unavoidable.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-08-07.mp3" length="17883885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-424</guid>
       <pubDate>Fri, 07 Aug 2026 07:10:10 +0000</pubDate>
@@ -329,7 +395,9 @@
     </item>
     <item>
       <title>AI Discovers Drug Candidates Entirely Without Human Intervention</title>
-      <description>For decades, human expertise has been the irreplaceable bottleneck in drug discovery—until now. Researchers have demonstrated the first fully autonomous AI system that forms hypotheses, designs experiments, interprets results, and iterates entirely without human intervention, collapsing discovery timelines from months to weeks and suddenly making rare diseases economically viable to treat.</description>
+      <description>For decades, human expertise has been the irreplaceable bottleneck in drug discovery—until now. Researchers have demonstrated the first fully autonomous AI system that forms hypotheses, designs experiments, interprets results, and iterates entirely without human intervention, collapsing discovery timelines from months to weeks and suddenly making rare diseases economically viable to treat.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-07-09.mp3" length="15625485" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-402</guid>
       <pubDate>Fri, 10 Jul 2026 03:13:12 +0000</pubDate>
@@ -338,7 +406,9 @@
     </item>
     <item>
       <title>Medical Manufacturing Breakthrough Slashes CAR-T Therapy Costs</title>
-      <description>For a decade, CAR-T therapy has saved lives—but only for those who could afford the million-dollar price tag. A manufacturing breakthrough from Japan just collapsed both the cost and production timeline, potentially unlocking this life-saving treatment for millions who've been locked out of access. This is the inflection point that transforms CAR-T from boutique medicine to scalable reality.</description>
+      <description>For a decade, CAR-T therapy has saved lives—but only for those who could afford the million-dollar price tag. A manufacturing breakthrough from Japan just collapsed both the cost and production timeline, potentially unlocking this life-saving treatment for millions who've been locked out of access. This is the inflection point that transforms CAR-T from boutique medicine to scalable reality.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-07-06.mp3" length="15363405" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-392</guid>
       <pubDate>Tue, 07 Jul 2026 03:09:24 +0000</pubDate>
@@ -347,7 +417,9 @@
     </item>
     <item>
       <title>How 370 Hidden Drugs Could Transform Human Aging</title>
-      <description>For years, drug discovery meant starting from scratch—a decade-long gamble to find molecules that might extend human healthspan. But researchers just identified 370 existing drugs with proven safety records that could fundamentally alter aging, collapsing the timeline from years to weeks and revealing a systematic bridge between computational biology and translational medicine that's about to reshape the next five years of longevity research.</description>
+      <description>For years, drug discovery meant starting from scratch—a decade-long gamble to find molecules that might extend human healthspan. But researchers just identified 370 existing drugs with proven safety records that could fundamentally alter aging, collapsing the timeline from years to weeks and revealing a systematic bridge between computational biology and translational medicine that's about to reshape the next five years of longevity research.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-29.mp3" length="13005645" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-369</guid>
       <pubDate>Tue, 30 Jun 2026 02:55:16 +0000</pubDate>
@@ -356,7 +428,9 @@
     </item>
     <item>
       <title>CAR-T Therapy Proves Its Long-Term Promise After Decade</title>
-      <description>After a decade of follow-up data, CAR-T therapy is no longer unproven—but what doctors are discovering about long-term outcomes is reshaping how they'll use it, and transforming the entire pipeline of next-generation immune therapies in ways that could redefine cancer treatment strategy. Find out what changed and why oncologists are moving this from experimental option to first-line standard.</description>
+      <description>After a decade of follow-up data, CAR-T therapy is no longer unproven—but what doctors are discovering about long-term outcomes is reshaping how they'll use it, and transforming the entire pipeline of next-generation immune therapies in ways that could redefine cancer treatment strategy. Find out what changed and why oncologists are moving this from experimental option to first-line standard.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-25.mp3" length="12027885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-355</guid>
       <pubDate>Fri, 26 Jun 2026 02:48:37 +0000</pubDate>
@@ -365,7 +439,9 @@
     </item>
     <item>
       <title>Aging Breakthrough: Small Molecules Extend Lifespan in Multiple Organisms</title>
-      <description>Scientists have cracked something they've been chasing for years: the ability to actually extend lifespan using drug-like molecules—not genetic tricks or lab conditions, but compounds that could move into human testing within the next two years. Meanwhile, a separate breakthrough is converging multiple aging pathways around a single, targetable mechanism, collapsing what was thought to be distant problems into one solvable puzzle—and the clinical timeline just accelerated dramatically.</description>
+      <description>Scientists have cracked something they've been chasing for years: the ability to actually extend lifespan using drug-like molecules—not genetic tricks or lab conditions, but compounds that could move into human testing within the next two years. Meanwhile, a separate breakthrough is converging multiple aging pathways around a single, targetable mechanism, collapsing what was thought to be distant problems into one solvable puzzle—and the clinical timeline just accelerated dramatically.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-22.mp3" length="16745325" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-343</guid>
       <pubDate>Tue, 23 Jun 2026 02:50:53 +0000</pubDate>
@@ -374,7 +450,9 @@
     </item>
     <item>
       <title>Gene Editing Moves From Theory Into Medical Practice</title>
-      <description>For years, gene editing existed in the realm of "someday." But three breakthrough trials happening right now reveal we've crossed a threshold—the question is no longer whether gene editing works, but which diseases we can actually fix first and how fast we can get these treatments to patients. Discover what's changed in the lab and clinic, and why the next few years will reshape medicine.</description>
+      <description>For years, gene editing existed in the realm of "someday." But three breakthrough trials happening right now reveal we've crossed a threshold—the question is no longer whether gene editing works, but which diseases we can actually fix first and how fast we can get these treatments to patients. Discover what's changed in the lab and clinic, and why the next few years will reshape medicine.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-18.mp3" length="15913965" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-331</guid>
       <pubDate>Fri, 19 Jun 2026 02:56:00 +0000</pubDate>
@@ -383,7 +461,9 @@
     </item>
     <item>
       <title>Dual Approach to Aging: Scientists Extend Human Lifespan</title>
-      <description>For decades, aging research pursued single solutions—clear out damaged cells OR rebuild tissue. New human-relevant trials just proved that strategy fundamentally wrong, showing lifespan extension only happens when you attack aging on multiple fronts simultaneously, upending billions in ongoing drug development and forcing a strategic reckoning across the industry. This isn't incremental progress; it's a complete reorientation of how medicine will approach aging by 2027.</description>
+      <description>For decades, aging research pursued single solutions—clear out damaged cells OR rebuild tissue. New human-relevant trials just proved that strategy fundamentally wrong, showing lifespan extension only happens when you attack aging on multiple fronts simultaneously, upending billions in ongoing drug development and forcing a strategic reckoning across the industry. This isn't incremental progress; it's a complete reorientation of how medicine will approach aging by 2027.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-11.mp3" length="14534925" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-307</guid>
       <pubDate>Fri, 12 Jun 2026 02:13:04 +0000</pubDate>
@@ -392,7 +472,9 @@
     </item>
     <item>
       <title>Cell Therapy Revolution: Making Expensive Treatments Finally Accessible</title>
-      <description>For a decade, cell therapies have saved lives—but at a price tag that puts them out of reach for most patients. A fundamental shift is happening right now that could democratize access to these treatments by attacking the one bottleneck that's made them impossibly expensive to manufacture. This is the moment the economics of medicine are being rewritten.</description>
+      <description>For a decade, cell therapies have saved lives—but at a price tag that puts them out of reach for most patients. A fundamental shift is happening right now that could democratize access to these treatments by attacking the one bottleneck that's made them impossibly expensive to manufacture. This is the moment the economics of medicine are being rewritten.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-08.mp3" length="19042605" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-294</guid>
       <pubDate>Tue, 09 Jun 2026 02:15:00 +0000</pubDate>
@@ -401,7 +483,9 @@
     </item>
     <item>
       <title>Lab Breakthroughs Finally Work: mRNA Cancer Vaccines Arrive</title>
-      <description>After years of lab promises, mRNA cancer vaccines are finally delivering durable results in actual patients—and multiple independent teams are publishing the same breakthrough simultaneously, signaling we've crossed from hype into reproducible reality. This is the moment the industry has been chasing for a decade, and understanding what's different this time could change how we think about personalized medicine entirely.</description>
+      <description>After years of lab promises, mRNA cancer vaccines are finally delivering durable results in actual patients—and multiple independent teams are publishing the same breakthrough simultaneously, signaling we've crossed from hype into reproducible reality. This is the moment the industry has been chasing for a decade, and understanding what's different this time could change how we think about personalized medicine entirely.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-06-04.mp3" length="17994285" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-279</guid>
       <pubDate>Fri, 05 Jun 2026 02:16:53 +0000</pubDate>
@@ -410,7 +494,9 @@
     </item>
     <item>
       <title>Gene Editing Therapy Slashes Cholesterol in Single Dose</title>
-      <description>For decades, treating high cholesterol meant a daily pill regimen for life—but this week, a single injection just rewrote that entire playbook, and the implications stretch far beyond one drug. We're witnessing the moment gene-editing technology breaks through from laboratory promise into real human medicine, with consequences that could reshape how we think about chronic disease management itself.</description>
+      <description>For decades, treating high cholesterol meant a daily pill regimen for life—but this week, a single injection just rewrote that entire playbook, and the implications stretch far beyond one drug. We're witnessing the moment gene-editing technology breaks through from laboratory promise into real human medicine, with consequences that could reshape how we think about chronic disease management itself.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-28.mp3" length="14483565" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-258</guid>
       <pubDate>Fri, 29 May 2026 02:14:47 +0000</pubDate>
@@ -419,7 +505,9 @@
     </item>
     <item>
       <title>Gene Therapy Breakthrough: Delivering CRISPR Directly to Brain</title>
-      <description>For decades, getting gene therapy into the human brain has been the impossible problem—we could edit the genes, but the immune system kept shutting it down. A breakthrough just crossed that barrier, and it's about to unlock an entire class of therapies that were stuck in limbo. This is the moment the field actually shifts from lab to patient.</description>
+      <description>For decades, getting gene therapy into the human brain has been the impossible problem—we could edit the genes, but the immune system kept shutting it down. A breakthrough just crossed that barrier, and it's about to unlock an entire class of therapies that were stuck in limbo. This is the moment the field actually shifts from lab to patient.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-25.mp3" length="14399565" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-244</guid>
       <pubDate>Tue, 26 May 2026 02:13:42 +0000</pubDate>
@@ -428,7 +516,9 @@
     </item>
     <item>
       <title>Precision Medicine Breakthroughs: CRISPR Accuracy Reaches New Heights</title>
-      <description>For years, CRISPR promised to revolutionize medicine but stumbled on a critical flaw: precision. Researchers just shattered that barrier with results so clean they're moving directly into human trials—and it's exposing an entirely new timeline for therapies we thought were still years away. This is the moment the field stops theorizing and starts delivering.</description>
+      <description>For years, CRISPR promised to revolutionize medicine but stumbled on a critical flaw: precision. Researchers just shattered that barrier with results so clean they're moving directly into human trials—and it's exposing an entirely new timeline for therapies we thought were still years away. This is the moment the field stops theorizing and starts delivering.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-21.mp3" length="17735085" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-224</guid>
       <pubDate>Fri, 22 May 2026 02:19:28 +0000</pubDate>
@@ -437,7 +527,9 @@
     </item>
     <item>
       <title>Gene-Editing Breakthrough: CRISPR Finally Reaches the Clinic</title>
-      <description>After years of hitting a biological wall, researchers have finally figured out how to deliver CRISPR directly into the beating human heart—and the implications are staggering. For the first time, genetic heart diseases that have only ever been managed are now potentially curable, and this breakthrough could move from lab to patient faster than anyone expected.</description>
+      <description>After years of hitting a biological wall, researchers have finally figured out how to deliver CRISPR directly into the beating human heart—and the implications are staggering. For the first time, genetic heart diseases that have only ever been managed are now potentially curable, and this breakthrough could move from lab to patient faster than anyone expected.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-18.mp3" length="17250765" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-211</guid>
       <pubDate>Tue, 19 May 2026 02:14:26 +0000</pubDate>
@@ -446,7 +538,9 @@
     </item>
     <item>
       <title>Amyloid Alone Can't Explain Cognitive Decline</title>
-      <description>For a decade, amyloid has dominated Alzheimer's research—but emerging evidence suggests the real culprit behind cognitive decline may be entirely different, reversible, and hiding in plain sight within your brain's blood vessels. This shift could fundamentally change how we approach brain aging and what we think is actually treatable.</description>
+      <description>For a decade, amyloid has dominated Alzheimer's research—but emerging evidence suggests the real culprit behind cognitive decline may be entirely different, reversible, and hiding in plain sight within your brain's blood vessels. This shift could fundamentally change how we approach brain aging and what we think is actually treatable.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-14.mp3" length="15656685" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-196</guid>
       <pubDate>Fri, 15 May 2026 02:19:11 +0000</pubDate>
@@ -455,7 +549,9 @@
     </item>
     <item>
       <title>AI-Designed Cancer Vaccine Enters Human Clinical Trials</title>
-      <description>For the first time, an AI-designed cancer vaccine is moving into human clinical trials—compressed from years of traditional development into months—forcing us to confront whether the real bottleneck in medicine was never the science, but everything that comes after. What this trial reveals about the future of drug development could reshape which diseases get treated first and how fast we can respond to them.</description>
+      <description>For the first time, an AI-designed cancer vaccine is moving into human clinical trials—compressed from years of traditional development into months—forcing us to confront whether the real bottleneck in medicine was never the science, but everything that comes after. What this trial reveals about the future of drug development could reshape which diseases get treated first and how fast we can respond to them.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-11.mp3" length="13573005" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-183</guid>
       <pubDate>Tue, 12 May 2026 02:10:45 +0000</pubDate>
@@ -464,7 +560,9 @@
     </item>
     <item>
       <title>Scientists Find First Direct Evidence Senescent Cells Cause Aging</title>
-      <description>For decades, senescent cells have been a compelling theory about aging—but scientists lacked direct proof they actually cause disease in living humans. That just changed, and the implications could reshape how we treat age-related neurological decline, vascular disease, and metabolic dysfunction within the next few years.</description>
+      <description>For decades, senescent cells have been a compelling theory about aging—but scientists lacked direct proof they actually cause disease in living humans. That just changed, and the implications could reshape how we treat age-related neurological decline, vascular disease, and metabolic dysfunction within the next few years.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-07.mp3" length="14872845" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-168</guid>
       <pubDate>Fri, 08 May 2026 02:21:28 +0000</pubDate>
@@ -473,7 +571,9 @@
     </item>
     <item>
       <title>Mount Sinai Researchers Overturn Basic mRNA Vaccine Assumptions</title>
-      <description>For years, we've assumed mRNA vaccines work the same way regardless of where they land in your body—but Mount Sinai researchers just discovered the organ itself is actively deciding whether immunity gets amplified or suppressed, overturning a foundational assumption that's been shaping vaccine design all along. This single insight is already reframing how we'll build everything from cancer therapies to personalized medicine—and it suggests we've been leaving critical performance on the table.</description>
+      <description>For years, we've assumed mRNA vaccines work the same way regardless of where they land in your body—but Mount Sinai researchers just discovered the organ itself is actively deciding whether immunity gets amplified or suppressed, overturning a foundational assumption that's been shaping vaccine design all along. This single insight is already reframing how we'll build everything from cancer therapies to personalized medicine—and it suggests we've been leaving critical performance on the table.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-05-04.mp3" length="14185965" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-155</guid>
       <pubDate>Tue, 05 May 2026 02:19:36 +0000</pubDate>
@@ -482,7 +582,9 @@
     </item>
     <item>
       <title>Gene Editing Moves From Lab Into Medical Practice</title>
-      <description>For over a decade, CRISPR gene editing has been locked in the lab—until now. This week, the first human gene therapy designed to treat disease permanently just crossed the threshold into the FDA's hands, and if approved, it will fundamentally reshape what doctors can actually cure rather than manage. The real shock isn't just this one therapy—it's what comes next when the floodgates open.</description>
+      <description>For over a decade, CRISPR gene editing has been locked in the lab—until now. This week, the first human gene therapy designed to treat disease permanently just crossed the threshold into the FDA's hands, and if approved, it will fundamentally reshape what doctors can actually cure rather than manage. The real shock isn't just this one therapy—it's what comes next when the floodgates open.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-04-30.mp3" length="17484045" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-140</guid>
       <pubDate>Fri, 01 May 2026 02:23:39 +0000</pubDate>
@@ -491,7 +593,9 @@
     </item>
     <item>
       <title>Pancreatic Cancer Vaccine Offers New Hope for Patients</title>
-      <description>Researchers have achieved sustained disease-free survival beyond 18 months in pancreatic cancer patients using a personalized neoantigen vaccine—a platform previously validated only in melanoma—marking a critical breakthrough in treating this notoriously immunotherapy-resistant cancer. This success signals that the vaccine approach can extend beyond melanoma to other difficult solid tumors, with Phase II trials expected in late 2024 and likely breakthrough designation designation status before year's end. The finding represents a fundamental shift in pancreatic cancer treatment, transforming what was previously considered an untreatable disease into one with viable immunological intervention.</description>
+      <description>Researchers have achieved sustained disease-free survival beyond 18 months in pancreatic cancer patients using a personalized neoantigen vaccine—a platform previously validated only in melanoma—marking a critical breakthrough in treating this notoriously immunotherapy-resistant cancer. This success signals that the vaccine approach can extend beyond melanoma to other difficult solid tumors, with Phase II trials expected in late 2024 and likely breakthrough designation designation status before year's end. The finding represents a fundamental shift in pancreatic cancer treatment, transforming what was previously considered an untreatable disease into one with viable immunological intervention.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-04-23.mp3" length="17481164" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-117</guid>
       <pubDate>Fri, 24 Apr 2026 02:42:01 +0000</pubDate>
@@ -500,7 +604,9 @@
     </item>
     <item>
       <title>CAR-NK Cells: How Cancer Therapy Went from Boutique to Commodity</title>
-      <description>CAR-T cell therapy proved that engineered immune cells could cure certain cancers, but the process of customizing each dose for individual patients kept it confined to a handful of specialized centers worldwide. Now CAR-NK cells—which work just as effectively but can be manufactured from healthy donors in scalable batches—are opening Phase I trials and threatening to upend the entire economics of cellular immunotherapy. This shift from personalized to off-the-shelf treatment could make life-saving cancer therapies accessible to thousands of patients by 2028.</description>
+      <description>CAR-T cell therapy proved that engineered immune cells could cure certain cancers, but the process of customizing each dose for individual patients kept it confined to a handful of specialized centers worldwide. Now CAR-NK cells—which work just as effectively but can be manufactured from healthy donors in scalable batches—are opening Phase I trials and threatening to upend the entire economics of cellular immunotherapy. This shift from personalized to off-the-shelf treatment could make life-saving cancer therapies accessible to thousands of patients by 2028.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-04-20.mp3" length="14568524" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-105</guid>
       <pubDate>Tue, 21 Apr 2026 02:39:12 +0000</pubDate>
@@ -509,7 +615,9 @@
     </item>
     <item>
       <title>Gene-edited porcine livers in patients: The organ shortage is finally a biotechnology problem</title>
-      <description>Gene-edited porcine livers are being perfused in acute liver failure patients at Xijing Hospital—the first clinical validation that xenotransplant organs can bridge or replace human transplantation, compressing waitlist timelines from years to weeks. Parallel breakthroughs in off-the-shelf cell therapies (FT836, CTX131) and mitochondrial biology are reshaping treatment accessibility and longevity pathways.</description>
+      <description>Gene-edited porcine livers are being perfused in acute liver failure patients at Xijing Hospital—the first clinical validation that xenotransplant organs can bridge or replace human transplantation, compressing waitlist timelines from years to weeks. Parallel breakthroughs in off-the-shelf cell therapies (FT836, CTX131) and mitochondrial biology are reshaping treatment accessibility and longevity pathways.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-04-15.mp3" length="15444045" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-133</guid>
       <pubDate>Wed, 15 Apr 2026 20:42:45 +0000</pubDate>
@@ -518,7 +626,9 @@
     </item>
     <item>
       <title>mRNA stops being emergency tech, becomes platform for cancer</title>
-      <description>mRNA platforms have solved critical stability problems, moving beyond infectious disease into personalized cancer vaccines—with Phase I trials actively recruiting in Shanghai. Simultaneously, CRISPR is transitioning from cell engineering to direct tissue injection, achieving 50% tumor elimination in head-and-neck cancers with single injections. Thymus regeneration research is unlocking immune durability, creating a convergence that reshapes how gene therapies work.</description>
+      <description>mRNA platforms have solved critical stability problems, moving beyond infectious disease into personalized cancer vaccines—with Phase I trials actively recruiting in Shanghai. Simultaneously, CRISPR is transitioning from cell engineering to direct tissue injection, achieving 50% tumor elimination in head-and-neck cancers with single injections. Thymus regeneration research is unlocking immune durability, creating a convergence that reshapes how gene therapies work.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-04-09.mp3" length="13412685" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-132</guid>
       <pubDate>Fri, 10 Apr 2026 02:33:58 +0000</pubDate>
@@ -527,7 +637,9 @@
     </item>
     <item>
       <title>CAR-T goes point-of-care: manufacturing moves inside the patient</title>
-      <description>Researchers have demonstrated CAR-T cells can now be engineered directly inside patients, eliminating the weeks-long manufacturing timeline and specialized facility requirement that made cell therapy rare and expensive. Three parallel approaches—in-body manufacturing, off-the-shelf allogeneic cells, and point-of-care engineering—are converging to make CAR-T accessible at scale by 2027-2028. Meanwhile, gene therapy and RNA vaccines are solving similar infrastructure bottlenecks through lipid nanoparticles and self-amplifying RNA.</description>
+      <description>Researchers have demonstrated CAR-T cells can now be engineered directly inside patients, eliminating the weeks-long manufacturing timeline and specialized facility requirement that made cell therapy rare and expensive. Three parallel approaches—in-body manufacturing, off-the-shelf allogeneic cells, and point-of-care engineering—are converging to make CAR-T accessible at scale by 2027-2028. Meanwhile, gene therapy and RNA vaccines are solving similar infrastructure bottlenecks through lipid nanoparticles and self-amplifying RNA.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-04-06.mp3" length="16491405" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-131</guid>
       <pubDate>Tue, 07 Apr 2026 02:36:10 +0000</pubDate>
@@ -536,7 +648,9 @@
     </item>
     <item>
       <title>The bottleneck moves: AI collapses mRNA vaccine timelines</title>
-      <description>A non-specialist used AI to design an mRNA cancer vaccine for his dog, got it manufactured, and it worked—signaling that the hard part of medicine is no longer discovery, but regulatory permission. Meanwhile, senotherapy research converges on FXR, homoharringtonine, and klotho as systematic aging interventions, and CRISPR therapies are moving from rare disease into real-world clinical scale.</description>
+      <description>A non-specialist used AI to design an mRNA cancer vaccine for his dog, got it manufactured, and it worked—signaling that the hard part of medicine is no longer discovery, but regulatory permission. Meanwhile, senotherapy research converges on FXR, homoharringtonine, and klotho as systematic aging interventions, and CRISPR therapies are moving from rare disease into real-world clinical scale.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-04-02.mp3" length="14847885" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-130</guid>
       <pubDate>Fri, 03 Apr 2026 02:35:00 +0000</pubDate>
@@ -545,7 +659,9 @@
     </item>
     <item>
       <title>Centenarian metabolotypes shift longevity from prediction to intervention</title>
-      <description>Researchers have identified distinct metabolic signatures in centenarians that can now be detected before age 80, shifting longevity science from observation to active intervention with metformin, circadian entrainment, and targeted probiotics. Convergent findings across model organisms reveal a circadian-mTOR-mitochondrial axis controlling aging, suggesting stacked interventions could begin human testing within 18 months. Meanwhile, CRISPR specificity breakthroughs and phase II trials in gene editing and xenotransplantation are removing regulatory blockers.</description>
+      <description>Researchers have identified distinct metabolic signatures in centenarians that can now be detected before age 80, shifting longevity science from observation to active intervention with metformin, circadian entrainment, and targeted probiotics. Convergent findings across model organisms reveal a circadian-mTOR-mitochondrial axis controlling aging, suggesting stacked interventions could begin human testing within 18 months. Meanwhile, CRISPR specificity breakthroughs and phase II trials in gene editing and xenotransplantation are removing regulatory blockers.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-03-30.mp3" length="15217965" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-129</guid>
       <pubDate>Tue, 31 Mar 2026 02:35:24 +0000</pubDate>
@@ -554,7 +670,9 @@
     </item>
     <item>
       <title>mRNA Cancer Vaccines Hit 50% Survival Gain—The Inflection Point</title>
-      <description>Moderna and Merck's personalized mRNA melanoma vaccine just demonstrated 50% reduction in death and recurrence risk over five years—moving from trial to standard-of-care territory. Simultaneously, AI-driven drug discovery, immunopeptidomics, and CRISPR gene therapy are compressing development timelines across oncology and rare disease. By 2028, the entire design-to-patient cycle for personalized mRNA therapies could reach 6–8 weeks.</description>
+      <description>Moderna and Merck's personalized mRNA melanoma vaccine just demonstrated 50% reduction in death and recurrence risk over five years—moving from trial to standard-of-care territory. Simultaneously, AI-driven drug discovery, immunopeptidomics, and CRISPR gene therapy are compressing development timelines across oncology and rare disease. By 2028, the entire design-to-patient cycle for personalized mRNA therapies could reach 6–8 weeks.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_breakthrough_medicine_2026-03-28.mp3" length="14182125" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-128</guid>
       <pubDate>Sat, 28 Mar 2026 05:53:32 +0000</pubDate>
@@ -563,7 +681,9 @@
     </item>
     <item>
       <title>The Personalized Cancer Vaccine Inflection Point</title>
-      <description>Moderna and Merck's personalized mRNA cancer vaccine has achieved a landmark 50% reduction in death and recurrence risk over five years in melanoma patients—moving from promising research to standard-of-care treatment. This episode explores why this moment represents a genuine inflection point in oncology: personalized neoantigen vaccines, designed by sequencing individual tumors and training the immune system to attack specific mutations, are now backed by durable survival data and scaling infrastructure, fundamentally changing how we treat solid tumors.</description>
+      <description>Moderna and Merck's personalized mRNA cancer vaccine has achieved a landmark 50% reduction in death and recurrence risk over five years in melanoma patients—moving from promising research to standard-of-care treatment. This episode explores why this moment represents a genuine inflection point in oncology: personalized neoantigen vaccines, designed by sequencing individual tumors and training the immune system to attack specific mutations, are now backed by durable survival data and scaling infrastructure, fundamentally changing how we treat solid tumors.
+
+Written and voiced with AI.</description>
       <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-03-24.mp3" length="12719564" type="audio/mpeg"/>
       <guid isPermaLink="false">brief-podcast-86</guid>
       <pubDate>Tue, 24 Mar 2026 18:01:36 +0000</pubDate>
