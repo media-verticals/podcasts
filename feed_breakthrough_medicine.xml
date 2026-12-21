@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:56:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:53:58 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>China Develops First Domestic Hemophilia B Gene Therapy</title>
+      <description>China has developed a complete hemophilia B gene therapy from viral engineering through manufacturing, claiming its first domestically produced gene therapy for this disease. But the research describing this achievement stays silent on the critical question: whether the therapy actually works or has regulatory approval—raising urgent questions about what this "first" really means and how progress gets measured as biotech capability reshapes globally.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-21.mp3" length="22262925" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-606</guid>
+      <pubDate>Mon, 21 Dec 2026 07:53:58 +0000</pubDate>
+      <itunes:duration>00:18:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRISPR Gene Editing Leaves More Traces Than Expected</title>
       <description>Gene therapy promised precision medicine at scale, but new research challenges fundamental assumptions about how the editing techniques actually work—raising urgent questions about safety, real costs, and access to treatments that may require rethinking from the ground up.
