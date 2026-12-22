@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:50:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:49:00 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_report.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>In Young Hearts, Immune Cells Age Decades Too Fast</title>
+      <description>Your heart's immune cells age differently than the rest of you—and in young people with heart failure, that aging clock runs decades ahead of schedule. What we just discovered about that cellular aging could rewrite how we understand and treat early heart disease.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-22.mp3" length="20798925" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-608</guid>
+      <pubDate>Tue, 22 Dec 2026 07:49:00 +0000</pubDate>
+      <itunes:duration>00:17:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Longevity Gene Caused Inflammation and Early Female Death</title>
       <description>What if the genes we're banking on to extend human lifespan are actually making things worse? A surprising result challenges the foundations of longevity research—and reveals why we've been systematically blind to crucial sex-specific dangers lurking in our most promising candidates.
