@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:53:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:58:25 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Two Out of Three Stomach Cancer Patients Respond to CAR-T</title>
+      <description>CAR-T therapy transformed blood cancers but remained blocked by solid tumors — a wall the field has never broken. A trial published this week offers the clearest evidence yet that barrier is finally moving, with direct implications for patients in a disease where options have been limited.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-24.mp3" length="22171245" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-611</guid>
+      <pubDate>Thu, 24 Dec 2026 07:58:25 +0000</pubDate>
+      <itunes:duration>00:18:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>China Develops First Domestic Hemophilia B Gene Therapy</title>
       <description>China has developed a complete hemophilia B gene therapy from viral engineering through manufacturing, claiming its first domestically produced gene therapy for this disease. But the research describing this achievement stays silent on the critical question: whether the therapy actually works or has regulatory approval—raising urgent questions about what this "first" really means and how progress gets measured as biotech capability reshapes globally.
