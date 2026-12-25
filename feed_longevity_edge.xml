@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:48:03 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_edge.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>AHSG Mimics Calorie Restriction's Aging Benefits</title>
+      <description>Your body makes a molecule that increases when eating less—and new research in primates suggests it may unlock some of calorie restriction's aging benefits without the deprivation. This week explores that possibility, plus unexpected discoveries about how fat tissue, senescent cells, and meal timing reshape aging.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-25.mp3" length="20255085" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-613</guid>
+      <pubDate>Fri, 25 Dec 2026 07:48:03 +0000</pubDate>
+      <itunes:duration>00:16:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>In Young Hearts, Immune Cells Age Decades Too Fast</title>
       <description>Your heart's immune cells age differently than the rest of you—and in young people with heart failure, that aging clock runs decades ahead of schedule. What we just discovered about that cellular aging could rewrite how we understand and treat early heart disease.
