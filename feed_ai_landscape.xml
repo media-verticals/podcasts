@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:16:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:50:44 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Opus 5.6 wins benchmarks, loses to caution</title>
+      <description>Claude's Opus 5.6 just topped the latest intelligence rankings. An Anthropic employee immediately flagged it as overcautious—and that contradiction reveals something essential about how the best-performing models are actually being built.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-26.mp3" length="15771885" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-615</guid>
+      <pubDate>Sat, 26 Dec 2026 07:50:44 +0000</pubDate>
+      <itunes:duration>00:13:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>OpenAI's Codex Refuses to Compose Music</title>
       <description>OpenAI's Codex abruptly stopped composing music, exposing a question builders can't ignore: as restrictions spread across labs with no warning, how do you know what your tools will refuse? That unpredictability is becoming a cost of building on these platforms.
