@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:48:07 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_report.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Marmosets Build Brain Plaques Without Cognitive Decline</title>
+      <description>The leading Alzheimer's therapies clear brain plaques but fail to prevent cognitive decline—exposing a fundamental gap in how we understand the disease. A primate study followed from birth reveals what researchers have overlooked.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2026-12-29.mp3" length="19968525" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-619</guid>
+      <pubDate>Tue, 29 Dec 2026 07:48:07 +0000</pubDate>
+      <itunes:duration>00:16:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AHSG Mimics Calorie Restriction's Aging Benefits</title>
       <description>Your body makes a molecule that increases when eating less—and new research in primates suggests it may unlock some of calorie restriction's aging benefits without the deprivation. This week explores that possibility, plus unexpected discoveries about how fat tissue, senescent cells, and meal timing reshape aging.
