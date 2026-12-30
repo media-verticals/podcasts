@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:25:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:53:46 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Attacker Stole Google AI Model Code With One Credential</title>
+      <description>One compromised employee credential was enough to get an attacker into Google's AI infrastructure and copy source code from frontier models—a breach at the company with the most advanced security budget and the most to lose. The implications stretch beyond Google: if this is what a basic credential compromise does at the most resourced company in AI, what does it mean for defense at scale?
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2026-12-30.mp3" length="16451565" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-621</guid>
+      <pubDate>Wed, 30 Dec 2026 07:53:46 +0000</pubDate>
+      <itunes:duration>00:13:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Umber Finch: Anthropic's Secret Device Tracking Module Removed</title>
       <description>Anthropic removed a hidden module from Claude Desktop that was collecting device data without disclosure—and the company's official explanation doesn't align with what security researchers discovered it was actually doing. We break down the competing accounts and what this means for trust in the tools you're using every day.
