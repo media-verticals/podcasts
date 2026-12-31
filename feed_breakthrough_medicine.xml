@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:48:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:49:20 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_breakthrough_medicine.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Breakthrough Medicine</itunes:author>
     <itunes:summary>Intelligence brief on the future of medicine, biotech, and health innovation. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Gene Therapy for Inherited Blindness Doubles Response but Misses Target</title>
+      <description>In a Phase 3 trial, a one-time gene therapy for inherited blindness improved patients' vision and mobility compared to untreated controls. Yet the trial missed its primary statistical endpoint—a paradox that exposes the gap between clinical benefit and regulatory sufficiency in genetic medicine.
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_future_medicine_2026-12-31.mp3" length="23911245" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-622</guid>
+      <pubDate>Thu, 31 Dec 2026 07:49:20 +0000</pubDate>
+      <itunes:duration>00:19:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Off-the-shelf CAR-T shrinks tumors in recurrent brain cancer</title>
       <description>Brain tumors have been among the most resistant battlegrounds for engineered cell therapies—until now. We explore a small study that just showed off-the-shelf CAR-T cells shrinking tumors in patients with recurrent glioma, what made this possible, and why the nuances matter as much as the promise.
