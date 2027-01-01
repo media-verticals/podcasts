@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:48:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:43:11 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_longevity_report.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Longevity Report</itunes:author>
     <itunes:summary>Intelligence brief on health, longevity, and life extension research. Written and voiced with AI.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Health &amp; Fitness"/>
+    <item>
+      <title>Antibody Sugars Track Age and Death Risk</title>
+      <description>A hidden biological clock in your antibodies tracks age and predicts mortality risk. New research measuring it across three countries raises a harder question: what makes a new aging biomarker actually worth having?
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_health_longevity_2027-01-01.mp3" length="22148205" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-624</guid>
+      <pubDate>Fri, 01 Jan 2027 12:43:11 +0000</pubDate>
+      <itunes:duration>00:18:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Marmosets Build Brain Plaques Without Cognitive Decline</title>
       <description>The leading Alzheimer's therapies clear brain plaques but fail to prevent cognitive decline—exposing a fundamental gap in how we understand the disease. A primate study followed from birth reveals what researchers have overlooked.
