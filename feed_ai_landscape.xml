@@ -8,7 +8,7 @@
     <link>https://media-verticals.github.io/podcasts/</link>
     <description>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:54:11 +0000</lastBuildDate>
     <atom:link href="https://media-verticals.github.io/podcasts/feed_ai_landscape.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>AI Landscape</itunes:author>
     <itunes:summary>AI Landscape is a daily show about what's moving in artificial intelligence: the models, the chips and data centers, the money, and the fights over rules. Each episode picks the day's biggest stories, ties them to what came before, and looks at what's coming next. About 15 minutes, every morning. Written and voiced with AI, with every claim checked against its source.</itunes:summary>
@@ -30,6 +30,17 @@
       <link>https://media-verticals.github.io/podcasts/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Anthropic Unintentionally Sent Chat Data to Sift for Two Years</title>
+      <description>Anthropic sent chat data to Sift for two years without catching it, and the duration reveals the real problem: a governance failure suggesting sensitive data flows to outside vendors without notice. If internal review processes can miss that completely, what's actually happening with your information elsewhere?
+
+Written and voiced with AI.</description>
+      <enclosure url="https://media-verticals.github.io/podcasts/podcast_ai_tech_2027-01-02.mp3" length="16408845" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-podcast-626</guid>
+      <pubDate>Sat, 02 Jan 2027 07:54:11 +0000</pubDate>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ChatGPT Desktop Leaked Code Even With Privacy Off</title>
       <description>Two of the largest AI companies have now admitted their desktop apps were sending your local data off your machine—even with privacy switched off. When the same vulnerability shows up at multiple vendors, it becomes an infrastructure problem, and changes what it means to install these tools at all.
